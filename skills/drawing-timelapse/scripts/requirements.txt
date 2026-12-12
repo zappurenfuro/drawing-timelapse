@@ -1,0 +1,5 @@
+skia-python>=138,<145
+fonttools>=4.55,<5
+numpy>=1.26,<3
+Pillow>=10.4,<13
+opencv-python-headless>=4.10,<6

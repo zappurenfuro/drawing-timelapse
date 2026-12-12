@@ -1,0 +1,4 @@
+interface:
+  display_name: "Drawing Timelapse"
+  short_description: "Paint layered illustrations and replay each stroke"
+  default_prompt: "Use $drawing-timelapse to draw my subject in editable layers and render a painting time-lapse with a live layer panel and 3D breakdown."
